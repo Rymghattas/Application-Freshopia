@@ -52,7 +52,7 @@ Recommandations de sécurité :
 
 ## Espace administrateur
 
-- Accès : utilisez `connexion.php` pour vous authentifier. ( email:admin@gmail.com / mdp:admin123 )
+- Accès : utilisez `connexion.php` pour vous authentifier. 
 -  Une fois connecté, vous êtes redirigé vers `admin_dashboard.php`.
 - Fonctions : tableau de bord, gestion basique des commandes / consultations. Le code d'administration est minimal et prévu pour être étendu.
 
